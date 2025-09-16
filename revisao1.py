@@ -1,8 +1,12 @@
 #ATIVIDADE 1
 
-# lista = [10, 20, 30]
+# lista = []
 
-# lista.insert(0, 15)
+# lista.append(10)
+# lista.append(20)
+# lista.append(30)
+# print(lista)
+# lista.insert(0,15)
 # print(lista)
 
 
